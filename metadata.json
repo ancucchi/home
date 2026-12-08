@@ -1,0 +1,6 @@
+{
+  "name": "home",
+  "description": "Hub personale dedicato al Vibe Coding con Google AI Studio: web app di utilità e giochi pronti all'uso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
